@@ -1,6 +1,8 @@
 # Offline Resume Pro (Android)
 
-100% offline Android resume builder (`205 KB` APK, zero `INTERNET` permission) for School & MNC applications with A4 PDF, direct A4 Printing, and MS Word (`.docx`) export.
+## Download for Android Phone (205 KB)
+- **[Tap here to download OfflineResumePro.apk (v1.0.0 — 205 KB)](https://github.com/hemendra05031985/offline-resume-pro/raw/main/releases/OfflineResumePro.apk)**
+- **Requirements:** Android 7.0+ (works on all 32-bit and 64-bit Android phones, **zero internet permission**).
 
 ## Features
 - **12 Pre-filled Role Guides & Samples:** School Principal, Vice Principal / Academic Coordinator, PGT/TGT Teacher, PRT/Montessori Teacher, School Administrator, School Counselor, MNC Operations Manager, Project Manager, HR Manager, Sales/BD Manager, Finance Manager, Software Tech Lead.
